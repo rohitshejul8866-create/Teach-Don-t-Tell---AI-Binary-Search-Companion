@@ -1,0 +1,6 @@
+{
+  "name": "Teach, Don't Tell - AI Binary Search Companion",
+  "description": "A stateful, Socratic AI tutoring companion for Binary Search with progressive hints, misconception detection, and deterministic guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
